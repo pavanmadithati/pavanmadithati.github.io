@@ -21,7 +21,7 @@ Security Program Strategy & Charter | Governance Model | Security Architecture R
 ---
 
 ### Network Security
-NGFW: Palo Alto, FortiGate, Cisco Firepower, Check Point  
+NGFW: Palo Alto (Panorama, Strata Cloud Manager), FortiGate, Cisco Firepower, Check Point  
 Firewall Policy Design | SSL Encryption/Decryption | App-ID | User-ID | Panorama | FortiManager | FortiAnalyzer  
 Network Segmentation (Macro/Micro) | East-West / North-South Controls | Cisco TrustSec (SGT, SXP)  
 VPN (IPsec, SSL) | Remote Access | Reverse Proxy  
@@ -46,7 +46,7 @@ Defender for Cloud | Azure Policy | Cloud Adoption Framework
 ---
 
 ### Cloud-Native Protection
-CNAPP (Prisma Cloud) | CSPM | CWPP | CIEM | DSPM | KSPM | ASPM  
+CNAPP (Microsoft Defender for Cloud) | CSPM | CWPP | CIEM | DSPM | KSPM | ASPM  
 Container Security | Kubernetes | Docker | AKS / EKS Container Scanning  
 Runtime Protection | Cloud Vulnerability & Exposure Management
 
@@ -67,7 +67,7 @@ SAST | DAST | SCA
 CI/CD Security Integration | Pipeline Hardening  
 Terraform Security | Infrastructure Security Controls  
 API Security | OAuth2 | OIDC | SAML  
-Wiz | Prisma Cloud Application Security | Snyk  
+Wiz | Defender for Cloud DevOps Security | Snyk  
 Software Supply Chain Security (SBOM, SLSA)
 
 ---
@@ -167,7 +167,8 @@ Oct 2023 to Jun 2026 | Remote
 
 * Designed enterprise security architecture supporting **700+ sites and 30,000 users**, strengthening the overall risk posture.
 * Implemented **Zero Trust segmentation and identity-aware access**, reducing lateral movement risk.
-* Led deployment of **Prisma Cloud (CNAPP)**, reducing critical cloud misconfigurations.
+* Led deployment of **Microsoft Defender for Cloud (CNAPP)**, reducing critical cloud misconfigurations.
+* Managed Palo Alto NGFW security policy centrally in **Strata Cloud Manager**.
 * Established **AWS and Azure security guardrails** using Infrastructure-as-Code, improving compliance visibility across **1,000+ workloads**.
 * Modernized SOC capabilities by implementing advanced **Sentinel analytics and automation**, cutting MTTD by **35%** and MTTR by **50%**.
 * Integrated security controls into CI/CD pipelines, preventing high-risk deployments and configuration drift and cutting misconfigurations by **40%**.
