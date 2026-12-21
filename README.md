@@ -1,7 +1,7 @@
 # Pavan Madithati
 **Enterprise Security Architect | Cybersecurity Leader | Zero Trust | Cloud, Network, App & Data Security**
 
-Atlanta, GA | Open to Remote / Relocation  
+USA/Canada | Open to Remote / Relocation  
 📧 pavan.madithati@hotmail.com  
 🔗 https://linkedin.com/in/pavanmadithati  
 
