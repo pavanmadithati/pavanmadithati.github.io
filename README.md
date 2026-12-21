@@ -41,7 +41,7 @@ AWS | Azure | Hybrid & Multi-Cloud Architecture
 VPC / VNets | Subnets | Routing | Security Groups / NSGs / NACLs  
 Cloud Guardrails | Landing Zones | ExpressRoute / Direct Connect | CDN | Site-to-Site VPN  
 Identity-Aware Access | Shared Responsibility Models  
-Defender for Cloud | Azure Policy | Cloud Adoption Framework
+Defender for Cloud | Azure Policy | Cloud Adoption Framework | Management Groups | Azure Application Gateway WAF
 
 ---
 
@@ -146,18 +146,20 @@ Jun 2026 to Present | Greater Phoenix Area, AZ
 * Cybersecurity for a North American manufacturer of custom cooling systems for data centers, healthcare and life sciences, engineering the controls for Azure, identity, network, apps, data and AI.
 * Built the cybersecurity program strategy and roadmap, aligned to business strategy and priorities and measured against **NIST CSF 2.0 and CIS Controls v8**, with **ISO 27001** as the management system framework.
 * Established the security charter, governance model and annual security budget.
-* Manage cloud security with **Defender for Cloud, Azure Policy**, landing zone design under the Cloud Adoption Framework, Entra ID and Conditional Access.
+* Lead the cybersecurity steering committee and security champions in every team, and drive secure by design, building security into every layer from the start.
+* Designed the Azure landing zone on the **Microsoft Cloud Adoption Framework** with security built in: management groups, landing zones, Entra ID and Conditional Access, Azure Policy guardrails, network segmentation and Defender for Cloud, and established security governance in Azure.
 * Lead critical and high severity incident response, investigations and **KQL threat hunting** mapped to MITRE ATT&CK in Microsoft Sentinel, Defender XDR, Defender for Endpoint and **Darktrace NDR**, and write the analytics rules.
 * Lead **Zero Trust, defense in depth and SASE** design with ZTNA, and defend email and Microsoft 365 with Defender for Office 365, Darktrace email, DMARC and Defender for Cloud Apps (CASB) policies.
 * Own IAM and identity security, setting the standard for every app and vendor: Entra ID SSO over SAML, OAuth 2.0 and OpenID Connect, RBAC and ABAC, passkeys, SCIM, PIM and **Delinea PAM**.
 * Run application, API and product security against OWASP, with STRIDE threat modeling, architecture reviews, and SAST, SCA and DAST in GitHub CI/CD pipelines.
+* Designed security for in-house APIs on Azure API Management and protected web applications with WAF on Azure Application Gateway.
 * Direct **AI and agentic AI security**: acceptable use policy, Copilot controls, a secure AI SDLC, an **MCP gateway** pattern governing AI agents, prompt injection threat models and secure AI operations (AIOps).
 * Own data security with **Microsoft Purview DLP, sensitivity labels and DSPM for AI**, and **Sentra DSPM** policies.
 * Built the vulnerability management program on Defender Vulnerability Management, with authenticated scanning of network and OT devices and risk based patching.
 * Run **Horizon3.ai NodeZero** autonomous penetration tests, validate fixes by re-running attack paths, and feed findings into vulnerability management. Use the results for **purple teaming** to test and tune detections.
 * Automate tasks in Python and Go with Claude Code and Sentinel SOAR playbooks.
 * Perform risk assessments and check SOC 2 reports for vendors and new projects.
-* Rewrote security awareness training in English, French and Spanish.
+* Established the security awareness training program for knowledge staff and plant workers.
 
 ---
 
@@ -262,8 +264,9 @@ May 2015 to Apr 2018
 
 ## Key Projects
 
-* **Cybersecurity program strategy, charter and roadmap** (XNRGY Climate Systems, Lead Cybersecurity Engineer, 2026 to Present): Wrote the cybersecurity charter and built the cybersecurity program strategy and roadmap, aligned to business strategy and priorities and measured against NIST CSF 2.0 and CIS Controls v8, with ISO 27001 as the management system framework.
+* **Cybersecurity program strategy, charter and roadmap** (XNRGY Climate Systems, Lead Cybersecurity Engineer, 2026 to Present): Wrote the cybersecurity charter and built the cybersecurity program strategy and roadmap, aligned to business strategy and priorities and measured against NIST CSF 2.0 and CIS Controls v8, with ISO 27001 as the management system framework. Lead the cybersecurity steering committee and a security champions program with a champion in every team, and drive secure by design so security is built into every layer from the start.
 * **AI and agentic AI security** (XNRGY Climate Systems, Lead Cybersecurity Engineer, 2026 to Present): Designed an MCP gateway pattern for AI agents, with allowlisted MCP servers and tool calls logged to Sentinel, and a secure AI SDLC with guardrails for AI-generated code. Threat modeled agents against MITRE ATLAS and the OWASP Top 10 for LLM, mapped to NIST AI RMF and ISO/IEC 42001.
+* **Azure landing zone and cloud security (CAF)** (XNRGY Climate Systems, Lead Cybersecurity Engineer, 2026 to Present): Designed the Azure landing zone on the Microsoft Cloud Adoption Framework with security built in: management group hierarchy, landing zones, identity, Azure Policy guardrails, network segmentation with Azure Firewall Premium, Virtual WAN and DDoS Protection, and Defender for Cloud. Established security governance in Azure, designed security for in-house APIs on Azure API Management and put web applications behind WAF on Azure Application Gateway.
 * **Data security with Microsoft Purview and Sentra DSPM** (XNRGY Climate Systems, Lead Cybersecurity Engineer, 2026 to Present): Write Microsoft Purview DLP policies and sensitivity labels mapped to the data classification policy, with DSPM for AI feeding Defender XDR and Sentinel. Added Sentra DSPM for sensitive data discovery and classification.
 * **Zero Trust and identity on Microsoft Entra ID** (Government of Alberta, Lead Enterprise Security Architect, 2023 to 2026): Architected Zero Trust identity with SSO, Conditional Access, PIM, JIT and RBAC for a 30,000 user workforce, cutting standing privileged account exposure 60%. Ran IGA access reviews and automated the PKI certificate lifecycle.
 * **SASE and SSE remote access** (Government of Alberta, Lead Enterprise Security Architect, 2023 to 2026): Moved remote access for a 30,000 user workforce from legacy VPN to SASE and SSE, with ZTNA for private applications and SWG and CASB for internet and SaaS traffic. Retired the VPN gateways while holding 99.9% availability.
@@ -274,9 +277,9 @@ May 2015 to Apr 2018
 ---
 
 ## Education
-Master’s in Electrical & Computer Engineering, Concordia University, Canada.	     2012 - 2014
+Master’s in Electrical & Computer Engineering, Concordia University, Canada.
 
-Bachelor of Technology in Electronics & Communication Engineering, JNTU University, India.   2007 – 2011
+Bachelor of Technology in Electronics & Communication Engineering, JNTU University, India.
 
 ---
 

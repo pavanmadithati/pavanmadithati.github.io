@@ -1,15 +1,17 @@
 document.addEventListener('DOMContentLoaded', () => {
     // Navbar Scroll Effect
     const navbar = document.querySelector('.navbar');
-    window.addEventListener('scroll', () => {
-        if (window.scrollY > 50) {
-            navbar.classList.add('scrolled');
-        } else {
-            navbar.classList.remove('scrolled');
-        }
-    });
+    if (navbar) {
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 50) {
+                navbar.classList.add('scrolled');
+            } else {
+                navbar.classList.remove('scrolled');
+            }
+        });
+    }
 
-    // Typewriter Effect for Hero
+    // Typewriter Effect for Hero (home page only)
     const heroTitle = document.getElementById('hero-title');
     const cursor = document.querySelector('.cursor');
     const textToType = "whoami --professional";
@@ -24,6 +26,7 @@ document.addEventListener('DOMContentLoaded', () => {
             // Add a completion line after a short delay
             setTimeout(() => {
                 const terminalBody = document.getElementById('terminal-content');
+                if (!terminalBody) return;
                 const resultLine = document.createElement('div');
                 resultLine.className = 'command-result';
                 resultLine.style.color = '#27c93f';
@@ -38,7 +41,9 @@ document.addEventListener('DOMContentLoaded', () => {
     }
 
     // Start typewriter after a small delay
-    setTimeout(typeWriter, 1000);
+    if (heroTitle) {
+        setTimeout(typeWriter, 1000);
+    }
 
     // Smooth Scroll for Navigation Links
     document.querySelectorAll('a[href^="#"]').forEach(anchor => {
@@ -54,8 +59,9 @@ document.addEventListener('DOMContentLoaded', () => {
         });
     });
 
-    // Scroll Reveal Animation
-    const revealElements = document.querySelectorAll('.glass-card, .timeline-item, .section-title');
+    // Scroll Reveal Animation (skipped when the user prefers reduced motion)
+    const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+    const revealElements = reduceMotion ? [] : document.querySelectorAll('.glass-card, .timeline-item, .section-title');
 
     const revealObserver = new IntersectionObserver((entries) => {
         entries.forEach(entry => {
@@ -80,20 +86,35 @@ document.addEventListener('DOMContentLoaded', () => {
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
     const navLinks = document.querySelector('.nav-links');
 
-    if (mobileMenuBtn) {
+    if (mobileMenuBtn && navLinks) {
         mobileMenuBtn.addEventListener('click', () => {
-            navLinks.style.display = navLinks.style.display === 'flex' ? 'none' : 'flex';
-            if (navLinks.style.display === 'flex') {
-                navLinks.style.flexDirection = 'column';
-                navLinks.style.position = 'absolute';
-                navLinks.style.top = '100%';
-                navLinks.style.left = '0';
-                navLinks.style.width = '100%';
-                navLinks.style.background = '#fff';
-                navLinks.style.padding = '1rem';
-                navLinks.style.borderBottom = '1px solid hsl(var(--border))';
-                navLinks.style.boxShadow = '0 10px 20px rgba(0,0,0,0.1)';
-            }
+            const open = navLinks.classList.toggle('open');
+            mobileMenuBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
         });
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navLinks.classList.remove('open');
+                mobileMenuBtn.setAttribute('aria-expanded', 'false');
+            });
+        });
+    }
+
+    // Experience page: Expand all / Collapse all roles
+    const expandAll = document.getElementById('expand-all');
+    const roles = document.querySelectorAll('details.role');
+
+    if (expandAll && roles.length) {
+        const sync = () => {
+            const allOpen = Array.from(roles).every(r => r.open);
+            expandAll.textContent = allOpen ? 'Collapse all' : 'Expand all';
+            expandAll.setAttribute('aria-expanded', allOpen ? 'true' : 'false');
+        };
+        expandAll.addEventListener('click', () => {
+            const allOpen = Array.from(roles).every(r => r.open);
+            roles.forEach(r => { r.open = !allOpen; });
+            sync();
+        });
+        roles.forEach(r => r.addEventListener('toggle', sync));
+        sync();
     }
 });
