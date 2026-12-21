@@ -68,7 +68,7 @@ CI/CD Security Integration | Pipeline Hardening
 Terraform Security | Infrastructure Security Controls  
 API Security | OAuth2 | OIDC | SAML  
 Wiz | Defender for Cloud DevOps Security | Snyk  
-Software Supply Chain Security (SBOM, SLSA)
+Software Supply Chain Security
 
 ---
 
@@ -181,7 +181,7 @@ Oct 2023 to Jun 2026 | Remote
 * Chaired the weekly **Security Architecture Review Board** and its exception process, closed **30+ audit gaps** against NIST CSF, NIST SP 800-53, ISO 27001 and PCI DSS within a year, and held zero audit findings in later reviews.
 * Ran **40+ threat modeling engagements** on applications, APIs, cloud integrations and AI/ML pipelines, with the OWASP Top 10 for LLM, and made it a required design gate.
 * Architected **Zero Trust identity on Microsoft Entra ID** with SSO, federation, Conditional Access, PIM, JIT and RBAC for the full workforce, cutting standing privileged account exposure **60%**.
-* Built CI/CD pipelines with Terraform baselines and policy as code with the platform team, and worked with application teams to set up SAST, DAST and SCA scanning, **SBOM and SLSA** supply chain controls, and AKS and EKS container scanning, cutting misconfigurations 40%.
+* Integrated security controls into CI/CD pipelines with the platform team using Terraform baselines and policy as code, and worked with application teams to set up SAST, DAST and SCA scanning and AKS and EKS container scanning, cutting misconfigurations 40%.
 * Built the **TrustSec SGT taxonomy and SXP propagation** that replaced IP ACLs with identity based segmentation on **3,500+ devices**, then automated ISE, TrustSec and firewall changes with Terraform and Python, shortening change cycles by **40%**.
 * Defined security controls for application Tiers 0 to 3, met by **90%+ of 1,000+ workloads**.
 * Implemented Microsoft 365 information protection and retention in **Purview**, classifying **1M+ documents**.
