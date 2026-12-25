@@ -925,3 +925,16 @@ a.logo {
     .nav-links { gap: 0.25rem; }
     .nav-links a { padding: 0.35rem 0.5rem; font-size: 0.78rem; }
 }
+
+/* Projects page: even two-column grid */
+.projects-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; align-items: stretch; }
+.projects-grid > .skill-category { margin: 0 !important; transform: none !important; display: flex; flex-direction: column; padding: 1rem 1.1rem; }
+.projects-grid > .skill-category h3 { font-size: 1.15rem; line-height: 1.3; }
+.projects-grid > .skill-category .timeline-org { margin-bottom: 0.5rem; }
+.projects-grid > .skill-category p { line-height: 1.6; }
+@media (max-width: 768px) { .projects-grid { grid-template-columns: 1fr; } }
+
+.projects-grid .impact { margin-top: auto; padding-top: 0.6rem; border-top: 1px solid rgb(var(--border)); color: rgb(var(--text-primary)); font-size: 0.95rem; }
+.projects-grid .impact span { display: inline-block; margin-right: 0.4rem; padding: 0.05rem 0.45rem; background: rgb(var(--primary)); color: #fff; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
+.projects-grid .impact b { color: rgb(var(--primary)); }
+.projects-grid > .skill-category > p:not(.impact) { margin-bottom: 0.6rem; }
