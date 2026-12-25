@@ -938,3 +938,10 @@ a.logo {
 .projects-grid .impact span { display: inline-block; margin-right: 0.4rem; padding: 0.05rem 0.45rem; background: rgb(var(--primary)); color: #fff; font-size: 0.75rem; font-weight: 700; letter-spacing: 0.04em; text-transform: uppercase; }
 .projects-grid .impact b { color: rgb(var(--primary)); }
 .projects-grid > .skill-category > p:not(.impact) { margin-bottom: 0.6rem; }
+
+/* Crisp project cards */
+.projects-grid .proj-summary { color: rgb(var(--text-primary)); font-weight: 500; margin-bottom: 0.4rem; line-height: 1.5; }
+.projects-grid .proj-points { margin: 0 0 0.6rem 1.1rem; padding: 0; color: rgb(var(--text-secondary)); font-size: 0.93rem; line-height: 1.5; }
+.projects-grid .proj-points li { margin-bottom: 0.2rem; }
+.projects-grid .proj-tags { display: flex; flex-wrap: wrap; gap: 0.3rem; margin-bottom: 0.7rem; }
+.projects-grid .proj-tags span { font-size: 0.72rem; padding: 0.1rem 0.45rem; border: 1px solid rgb(var(--border)); color: rgb(var(--text-secondary)); background: rgba(16,163,74,0.04); }
