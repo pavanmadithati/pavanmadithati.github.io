@@ -6,9 +6,13 @@ USA / Canada | Open to Remote / Relocation
 
 ---
 
-## Professional Summary
+## Career Path
 
-I'm a hands-on cybersecurity leader and enterprise security architect with 13+ years protecting environments of up to 30,000 users, 700+ sites and 1,000+ workloads, across network, cloud, data, identity and SOC. I translate business objectives into a program's charter, strategy and roadmap, then design and configure the controls myself, and I lead cross-functional teams through digital transformation. Today I'm building the program from scratch at a North American manufacturer. Before that I delivered Zero Trust, SASE and SSE, CNAPP and SOC modernization for the Government of Alberta. My depth is in AWS and Azure security, enterprise network architecture, detection engineering and DevSecOps automation. I've advised a CISO and executives on risk-based decisions, multi-year security roadmaps and measurable risk reduction, chaired an architecture review board and mentored architects, analysts and engineers.
+* **2026 to Present: Lead Cybersecurity Engineer, XNRGY Climate Systems.** Building a full cybersecurity program from scratch: strategy, roadmap and controls.
+* **2023 to 2026: Lead Enterprise Security Architect, Government of Alberta.** Chaired the ARB, advised the CISO, led Zero Trust, SASE and SOC modernization for 30,000 users.
+* **2021 to 2023: Enterprise Security Architect Consultant, Government of Alberta.** Multi-cloud baselines for 18 ministries, IAM federation and two firewall migrations.
+* **2018 to 2021: Senior Security Consultant, Government of Alberta.** Cisco ISE NAC and segmentation at 560+ sites, NGFW for 700+ sites, Level III incident response.
+* **2014 to 2018: Network and Information Security, AFSC and IT Partners.** Foundations in firewalls, segmentation and client security.
 
 ---
 
