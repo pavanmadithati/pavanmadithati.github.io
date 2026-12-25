@@ -94,7 +94,7 @@ KQL | Splunk ES | Defender for Endpoint | Darktrace
 Rapid7 | Tenable Nessus  
 Penetration Testing Coordination  
 Risk-Based Remediation Programs  
-Horizon3.ai NodeZero Autonomous Penetration Testing | Fix Validation | Defender Vulnerability Management
+NodeZero Autonomous Penetration Testing (Black Box and White Box) | Fix Validation | Defender Vulnerability Management
 
 ---
 
@@ -143,10 +143,11 @@ PCNSA (Palo Alto Networks Certified Network Security Administrator), expired
 
 Jun 2026 to Present | Greater Phoenix Area, AZ
 
-* Cybersecurity for a North American manufacturer of custom cooling systems for data centers, healthcare and life sciences, engineering the controls for Azure, identity, network, apps, data and AI.
-* Built the cybersecurity program strategy and roadmap, aligned to business strategy and priorities and measured against **NIST CSF 2.0 and CIS Controls v8**, with **ISO 27001** as the management system framework.
+* Lead security and cross-functional teams through digital transformation at a North American manufacturer of custom cooling systems for data centers, healthcare and life sciences, engineering the controls for Azure, identity, network, apps, data and AI.
+* Translated business objectives into the cybersecurity program strategy and roadmap, measured against **NIST CSF 2.0 and CIS Controls v8**, with **ISO 27001** as the management system framework.
 * Established the security charter, governance model and annual security budget.
 * Lead the cybersecurity steering committee and security champions in every team, and drive secure by design, building security into every layer from the start.
+* Established reusable security architecture standards, patterns and templates, and write architecture decision records (ADRs) for the architecture review board.
 * Designed the Azure landing zone on the **Microsoft Cloud Adoption Framework** with security built in: management groups, landing zones, Entra ID and Conditional Access, Azure Policy guardrails, network segmentation and Defender for Cloud, and established security governance in Azure.
 * Lead critical and high severity incident response, investigations and **KQL threat hunting** mapped to MITRE ATT&CK in Microsoft Sentinel, Defender XDR, Defender for Endpoint and **Darktrace NDR**, and write the analytics rules.
 * Lead **Zero Trust, defense in depth and SASE** design with ZTNA, and defend email and Microsoft 365 with Defender for Office 365, Darktrace email, DMARC and Defender for Cloud Apps (CASB) policies.
@@ -156,7 +157,7 @@ Jun 2026 to Present | Greater Phoenix Area, AZ
 * Direct **AI and agentic AI security**: acceptable use policy, Copilot controls, a secure AI SDLC, an **MCP gateway** pattern governing AI agents, prompt injection threat models and secure AI operations (AIOps).
 * Own data security with **Microsoft Purview DLP, sensitivity labels and DSPM for AI**, and **Sentra DSPM** policies.
 * Built the vulnerability management program on Defender Vulnerability Management, with authenticated scanning of network and OT devices and risk based patching.
-* Run **Horizon3.ai NodeZero** autonomous penetration tests, validate fixes by re-running attack paths, and feed findings into vulnerability management. Use the results for **purple teaming** to test and tune detections.
+* Run **NodeZero** autonomous black box and white box penetration tests, validate fixes by re-running attack paths, and feed findings into vulnerability management. Use the results for **purple teaming** to test and tune detections.
 * Automate tasks in Python and Go with Claude Code and Sentinel SOAR playbooks.
 * Perform risk assessments and check SOC 2 reports for vendors and new projects.
 * Established the security awareness training program for knowledge staff and plant workers.
@@ -167,6 +168,7 @@ Jun 2026 to Present | Greater Phoenix Area, AZ
 
 Oct 2023 to Jun 2026 | Remote
 
+* Led security architecture and cross-functional teams through digital transformation for a **30,000 user government** of 18 ministries, briefing the CISO and executives on risk metrics and mentoring architects, analysts and engineers.
 * Designed enterprise security architecture supporting **700+ sites and 30,000 users**, strengthening the overall risk posture.
 * Implemented **Zero Trust segmentation and identity-aware access**, reducing lateral movement risk.
 * Led deployment of **Microsoft Defender for Cloud (CNAPP)**, reducing critical cloud misconfigurations.
@@ -177,8 +179,8 @@ Oct 2023 to Jun 2026 | Remote
 * Implemented **Arbor-based DDoS protection** with BGP traffic control, reducing attack impact.
 * Developed executive security dashboards and risk metrics to support enterprise decision-making.
 * Briefed the CISO and executives on risk posture, and mentored solution architects, security analysts and network engineers.
-* Owned the enterprise security framework: reference architectures, standards and **10+ reusable patterns** for Zero Trust, IAM, API security, encryption and secrets, used in **80%+** of new designs.
-* Chaired the weekly **Security Architecture Review Board** and its exception process, closed **30+ audit gaps** against NIST CSF, NIST SP 800-53, ISO 27001 and PCI DSS within a year, and held zero audit findings in later reviews.
+* Established reusable security architecture standards, patterns and templates (reference architectures and **10+ patterns** for Zero Trust, IAM, API security, encryption and secrets), used in **80%+** of new designs.
+* Chaired the weekly **Security Architecture Review Board**, recorded design decisions as architecture decision records (ADRs) and ran the exception process, closing **30+ audit gaps** against NIST CSF, NIST SP 800-53, ISO 27001 and PCI DSS within a year, with zero findings in later audits.
 * Ran **40+ threat modeling engagements** on applications, APIs, cloud integrations and AI/ML pipelines, with the OWASP Top 10 for LLM, and made it a required design gate.
 * Architected **Zero Trust identity on Microsoft Entra ID** with SSO, federation, Conditional Access, PIM, JIT and RBAC for the full workforce, cutting standing privileged account exposure **60%**.
 * Integrated security controls into CI/CD pipelines with the platform team using Terraform baselines and policy as code, and worked with application teams to set up SAST, DAST and SCA scanning and AKS and EKS container scanning, cutting misconfigurations 40%.
@@ -264,7 +266,7 @@ May 2015 to Apr 2018
 
 ## Key Projects
 
-* **Cybersecurity program strategy, charter and roadmap** (XNRGY Climate Systems, Lead Cybersecurity Engineer, 2026 to Present): Wrote the cybersecurity charter and built the cybersecurity program strategy and roadmap, aligned to business strategy and priorities and measured against NIST CSF 2.0 and CIS Controls v8, with ISO 27001 as the management system framework. Lead the cybersecurity steering committee and a security champions program with a champion in every team, and drive secure by design so security is built into every layer from the start.
+* **Cybersecurity program strategy, charter and roadmap** (XNRGY Climate Systems, Lead Cybersecurity Engineer, 2026 to Present): Wrote the cybersecurity charter and translated business objectives into the cybersecurity program strategy and roadmap, measured against NIST CSF 2.0 and CIS Controls v8, with ISO 27001 as the management system framework. Lead the cybersecurity steering committee and a security champions program with a champion in every team, and drive secure by design so security is built into every layer from the start. Established reusable security architecture standards, patterns and templates, and write architecture decision records (ADRs) for the architecture review board.
 * **AI and agentic AI security** (XNRGY Climate Systems, Lead Cybersecurity Engineer, 2026 to Present): Designed an MCP gateway pattern for AI agents, with allowlisted MCP servers and tool calls logged to Sentinel, and a secure AI SDLC with guardrails for AI-generated code. Threat modeled agents against MITRE ATLAS and the OWASP Top 10 for LLM, mapped to NIST AI RMF and ISO/IEC 42001.
 * **Azure landing zone and cloud security (CAF)** (XNRGY Climate Systems, Lead Cybersecurity Engineer, 2026 to Present): Designed the Azure landing zone on the Microsoft Cloud Adoption Framework with security built in: management group hierarchy, landing zones, identity, Azure Policy guardrails, network segmentation with Azure Firewall Premium, Virtual WAN and DDoS Protection, and Defender for Cloud. Established security governance in Azure, designed security for in-house APIs on Azure API Management and put web applications behind WAF on Azure Application Gateway.
 * **Data security with Microsoft Purview and Sentra DSPM** (XNRGY Climate Systems, Lead Cybersecurity Engineer, 2026 to Present): Write Microsoft Purview DLP policies and sensitivity labels mapped to the data classification policy, with DSPM for AI feeding Defender XDR and Sentinel. Added Sentra DSPM for sensitive data discovery and classification.
